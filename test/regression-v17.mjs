@@ -218,7 +218,7 @@ test("MCP codex_config and codex_info expose v1.7 watchdog & periodic inspection
     assert.match(res.content[0].text, /Periodic Inspection: 240s/);
 
     const info = await client.callTool("codex_info", {});
-    assert.match(info.content[0].text, /v1\.8\.0/);
+    assert.match(info.content[0].text, /v1\.8\.1/);
     assert.match(info.content[0].text, /L1 Watchdog: policy=always, silence=3600s, reconnect=75s/);
     assert.match(info.content[0].text, /Auto-Heal: on \(maxHeals=3\)/);
     assert.match(info.content[0].text, /Periodic Inspection: 240s/);

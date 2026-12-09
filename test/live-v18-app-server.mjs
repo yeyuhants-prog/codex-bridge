@@ -101,7 +101,7 @@ try {
   assert.equal(ack.status, "accepted", JSON.stringify(ack));
   assert.equal(ack.turnId, expectedTurnId);
   const answer = await complete(job);
-  assert.match(answer, /\b1\.8\.0\b/);
+  assert.match(answer, /\b1\.8\.1\b/);
   assert.ok(answer.includes(marker), answer);
   assert.ok(job.steerCount >= 1);
   console.log(JSON.stringify({ steer: ack.status, turnId: ack.turnId, sessionId: job.sessionId,

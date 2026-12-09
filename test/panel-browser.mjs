@@ -13,7 +13,7 @@ function preload() {
   const A = "aaaa0000-source";
   const B = "bbbb0000-target";
   const state = {
-    codex: { found: true, version: "codex-cli 0.171" }, pluginVersion: "1.8.0", tomlDefaults: { modelProvider: "openai_http" },
+    codex: { found: true, version: "codex-cli 0.171" }, pluginVersion: "1.8.1", tomlDefaults: { modelProvider: "openai_http" },
     settings: { language: "zh", sandbox: "read-only", modelRouting: "flexible", taskTimeoutSeconds: 7200, transport: "default" },
     models: [], goalsStore: { activeGoalId: "open", goals: [
       { id: "open", title: "Current goal", status: "active", milestones: [{ id: "m1", title: "Verify", status: "pending" }] },
@@ -121,6 +121,13 @@ async function exercise(width) {
   const cfg = window.fixture;
   await wait(() => /^(▶|运行) 1$/.test($("#tab-run-badge").textContent) && $("#tab-badge").textContent === String(all("#goal-select option").length || 1), "initial render");
   layout();
+  // Host light theme injects CSS variables on <html> and inline body styles; the panel palette must stay fixed.
+  for (const [key, value] of [["--background", "#ffffff"], ["--foreground", "#111111"], ["--muted-foreground", "#555555"]])
+    document.documentElement.style.setProperty(key, value);
+  Object.assign(document.body.style, { background: "var(--background, #fafafa)", color: "var(--foreground, #333)" });
+  check(getComputedStyle(document.body).color === "rgb(238, 240, 248)" && getComputedStyle(document.documentElement).backgroundColor === "rgb(13, 15, 23)"
+    && getComputedStyle($("#goal-select")).color === "rgb(238, 240, 248)", "fixed palette ignores host light theme");
+  for (const key of ["--background", "--foreground", "--muted-foreground"]) document.documentElement.style.removeProperty(key);
   for (const [attribute, setting, values] of [
     ["model-routing", "modelRouting", ["pinned", "flexible"]],
     ["timeout", "taskTimeoutSeconds", [0, 1800, 3600, 14400, 7200]],

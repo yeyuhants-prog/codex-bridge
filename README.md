@@ -6,7 +6,7 @@
 
 **Just describe what you want in plain language — let Antigravity (Gemini) turn it into precise specs, dispatch your local OpenAI Codex (GPT) worker, and supervise every step until verified.**
 
-[![Version](https://img.shields.io/badge/version-1.8.0-7c3aed?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-1.8.1-7c3aed?style=flat-square)](./plugin.json)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-22c55e?style=flat-square)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-0ea5e9?style=flat-square)](#architecture)
 [![MCP](https://img.shields.io/badge/protocol-MCP%20Stdio-f59e0b?style=flat-square)](https://modelcontextprotocol.io/)
@@ -73,6 +73,8 @@ Native dark UI embedded directly inside Antigravity's **Plugins** side pane, wit
   Reads your local `~/.codex/models_cache.json` automatically. Use **Flexible per task** to say *"run this with `gpt-6.2-sol`"* on the fly, or switch to **Pinned model** to lock a single worker model.
 - **App Server and goal navigation in v1.8.0**
   Choose Exec CLI or App Server for background work. App Server cards show the current turn, steering count and token budget. Native Goal continuation is experimental. Archived goals can reveal linked tasks across chats and pages, or open the owning chat. The tab badge distinguishes local jobs, open goals and activity elsewhere.
+- **Fixed panel palette in v1.8.1**
+  The sidecar panel keeps its own dark palette and no longer inherits the host light theme, so text stays readable in Antigravity light mode. The goal tab shows the goal count and a separate running-job badge.
 - **Three-tier monitoring and recovery**
   - **L1 Phase-Aware Watchdog**: The default `reconnect_only` warns during prolonged silence and recovers stuck reconnects. Choose `always` to stop on silence as well, or `off` to disable the watchdog.
   - **L2 Periodic Sub-Model Inspection**: Sends configurable periodic check-ins (`Off / 3 / 5 / 10 min`) to the original conversation so Antigravity can delegate fast, read-only health checks to a lightweight `flash_lite` subagent without cluttering the main context.

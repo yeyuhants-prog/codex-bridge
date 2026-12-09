@@ -6,7 +6,7 @@
 
 **你只管说大白话，让 Antigravity（Gemini）把想法翻译成精准指令并全程监工，指挥本机 OpenAI Codex（GPT）把活干到验收通过。**
 
-[![Version](https://img.shields.io/badge/version-1.8.0-7c3aed?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-1.8.1-7c3aed?style=flat-square)](./plugin.json)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-22c55e?style=flat-square)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-0ea5e9?style=flat-square)](#架构一览)
 [![MCP](https://img.shields.io/badge/protocol-MCP%20Stdio-f59e0b?style=flat-square)](https://modelcontextprotocol.io/)
@@ -73,6 +73,8 @@
   自动读取你本机的 `~/.codex/models_cache.json`。支持 **`按指令灵活切换 (flexible)`**（对话里随口说“用 `gpt-6.2-sol` 跑”就能生效），也支持 **`锁定指定模型 (pinned)`** 严格固定执行模型。
 - **v1.8.0 执行引擎与目标定位**
   后台任务可选 Exec CLI 或 App Server。App Server 卡片显示当前轮次、纠偏次数和 Token 预算，支持实时纠偏及实验性的原生 Goal 自动续轮。已归档目标可跨对话、跨页定位关联任务，也可打开归属对话。页签角标区分当前运行任务、活跃目标和其他对话的活动。
+- **v1.8.1 面板固定配色**
+  侧边栏面板使用固定深色配色，不再继承宿主浅色主题，Antigravity 白色背景模式下文字也清晰可读。目标页签分别显示目标数与运行任务数。
 - **三层监控与断流自动自愈**
   - **L1 阶段感知看门狗**：默认 `reconnect_only` 对长时间静默给出提示，对重连卡死执行自愈。`always` 也会停止长时间静默的任务，`off` 关闭看门狗。
   - **L2 轻量子模型定时巡检**：支持配置巡检间隔（`关闭 / 3 / 5 / 10 分钟`），定时推送检验提醒回原对话，由只读轻量子模型（`flash_lite`）快速体检并回传 ≤5 行结论，既防跑偏又不污染主脑上下文。

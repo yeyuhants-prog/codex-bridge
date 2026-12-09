@@ -38,7 +38,7 @@ import {
 
 const SERVER_INFO = {
   name: "codex-mcp-bridge",
-  version: "1.8.0",
+  version: "1.8.1",
 };
 
 const SUPPORTED_PROTOCOL_VERSIONS = [

@@ -1,13 +1,13 @@
 :root {
   color-scheme: dark;
   /* Nebula Violet × Electric Sky palette — seamlessly anchored to Antigravity's dark surface */
-  --cb-bg: var(--background, #0d0f17);
+  --cb-bg: #0d0f17; /* fixed: do not inherit host light/dark theme */
   --cb-surface: rgba(24, 27, 42, 0.82);
   --cb-surface-solid: #171a29;
   --cb-surface-hover: rgba(36, 41, 64, 0.92);
   --cb-inset: rgba(12, 14, 24, 0.72);
-  --cb-fg: var(--foreground, #eef0f8);
-  --cb-muted: var(--muted-foreground, #96a0bc);
+  --cb-fg: #eef0f8;
+  --cb-muted: #96a0bc;
   --cb-border: rgba(148, 163, 218, 0.16);
   --cb-border-strong: rgba(167, 139, 250, 0.42);
   --cb-brand: #a78bfa;
@@ -1350,3 +1350,10 @@ button:disabled { cursor: default; opacity: .5; }
   .card-head { flex-wrap: wrap; }
   .seg-btn { padding: 7px 8px; }
 }
+
+/* v1.8.1 fixed palette: the panel keeps its own dark colors regardless of the host theme. */
+html, body { color-scheme: dark; }
+input, textarea, select, option, button { color: var(--cb-fg); }
+input, textarea, select { background-color: var(--cb-inset); }
+select option, select optgroup { background-color: var(--cb-surface-solid); color: var(--cb-fg); }
+input::placeholder, textarea::placeholder { color: var(--cb-muted); opacity: 1; }

@@ -434,7 +434,7 @@ async function buildState(query = {}) {
       return { cwd: job?.cwd || null, conversationId: job?.conversationId || null, transferredFrom: job?.transferredFrom || null,
         durationMs: null, usage: null, model: "", reasoningEffort: "", ...row };
     });
-    return { pluginVersion: "1.8.0", codex, tomlDefaults, models, settings,
+    return { pluginVersion: "1.8.1", codex, tomlDefaults, models, settings,
       goalsStore, jobs, history, conversationId: convId || null };
   });
 }
