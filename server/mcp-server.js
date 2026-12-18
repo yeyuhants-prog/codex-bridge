@@ -38,7 +38,7 @@ import {
 
 const SERVER_INFO = {
   name: "codex-mcp-bridge",
-  version: "1.8.1",
+  version: "1.8.2",
 };
 
 const SUPPORTED_PROTOCOL_VERSIONS = [
@@ -152,7 +152,7 @@ const COMMON_RUN_PROPERTIES = {
   },
   reasoning_effort: {
     type: "string",
-    enum: ["low", "medium", "high", "xhigh", "max", "ultra"],
+    enum: ["low", "medium", "high", "xhigh", "max", "ultra", "persistent"],
     description:
       "Optional reasoning effort override for Codex. Omit to use the level selected in the Codex Bridge UI panel or Codex default.",
   },
@@ -516,7 +516,7 @@ const TOOLS = [
         },
         reasoning_effort: {
           type: "string",
-          enum: ["", "low", "medium", "high", "xhigh", "max", "ultra"],
+          enum: ["", "low", "medium", "high", "xhigh", "max", "ultra", "persistent"],
           description:
             "Set default reasoning effort (pass '' to follow model/config default).",
         },

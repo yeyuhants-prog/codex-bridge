@@ -1,7 +1,7 @@
 import { I18N } from "./i18n.mjs";
 import { taskRows, taskView, conversationOf, sameConversation, isActive, shortId, responseData, resolveGoalLocation, activityCounts } from "./view-model.mjs";
 
-const FALLBACK_EFFORTS = ["low", "medium", "high", "xhigh", "max", "ultra"];
+const FALLBACK_EFFORTS = ["low", "medium", "high", "xhigh", "max", "ultra", "persistent"];
 
 let state = null;
 let rows = [];

@@ -6,7 +6,7 @@
 
 **Just describe what you want in plain language — let Antigravity (Gemini) turn it into precise specs, dispatch your local OpenAI Codex (GPT) worker, and supervise every step until verified.**
 
-[![Version](https://img.shields.io/badge/version-1.8.1-7c3aed?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-1.8.2-7c3aed?style=flat-square)](./plugin.json)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-22c55e?style=flat-square)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-0ea5e9?style=flat-square)](#architecture)
 [![MCP](https://img.shields.io/badge/protocol-MCP%20Stdio-f59e0b?style=flat-square)](https://modelcontextprotocol.io/)

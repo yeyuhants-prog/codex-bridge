@@ -6,7 +6,7 @@
 
 **你只管说大白话，让 Antigravity（Gemini）把想法翻译成精准指令并全程监工，指挥本机 OpenAI Codex（GPT）把活干到验收通过。**
 
-[![Version](https://img.shields.io/badge/version-1.8.1-7c3aed?style=flat-square)](./plugin.json)
+[![Version](https://img.shields.io/badge/version-1.8.2-7c3aed?style=flat-square)](./plugin.json)
 [![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-22c55e?style=flat-square)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-0ea5e9?style=flat-square)](#架构一览)
 [![MCP](https://img.shields.io/badge/protocol-MCP%20Stdio-f59e0b?style=flat-square)](https://modelcontextprotocol.io/)

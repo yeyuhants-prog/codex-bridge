@@ -29,7 +29,7 @@ for await (const line of createInterface({ input: process.stdin })) {
   const reply = result => send({ id: m.id, result });
   const reject = (code, message, data) => send({ id: m.id, error: { code, message, data } });
   if (m.method === "initialize") {
-    assert.deepEqual(m.params.clientInfo, { name: "codex-bridge", title: "Codex Bridge", version: "1.8.1" });
+    assert.deepEqual(m.params.clientInfo, { name: "codex-bridge", title: "Codex Bridge", version: "1.8.2" });
     if (scenario === "initialize") reject(-32600, "initialize failure");
     else if (scenario === "approvals") {
       initId = m.id;

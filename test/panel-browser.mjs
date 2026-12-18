@@ -13,7 +13,7 @@ function preload() {
   const A = "aaaa0000-source";
   const B = "bbbb0000-target";
   const state = {
-    codex: { found: true, version: "codex-cli 0.171" }, pluginVersion: "1.8.1", tomlDefaults: { modelProvider: "openai_http" },
+    codex: { found: true, version: "codex-cli 0.171" }, pluginVersion: "1.8.2", tomlDefaults: { modelProvider: "openai_http" },
     settings: { language: "zh", sandbox: "read-only", modelRouting: "flexible", taskTimeoutSeconds: 7200, transport: "default" },
     models: [], goalsStore: { activeGoalId: "open", goals: [
       { id: "open", title: "Current goal", status: "active", milestones: [{ id: "m1", title: "Verify", status: "pending" }] },

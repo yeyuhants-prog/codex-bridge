@@ -93,6 +93,7 @@ const VALID_EFFORTS = new Set([
   "xhigh",
   "max",
   "ultra",
+  "persistent",
 ]);
 
 export function loadSettings() {

@@ -375,7 +375,8 @@ export function effortSilenceMultiplier(effort) {
     case "medium": return 1;
     case "xhigh": return 3;
     case "max":
-    case "ultra": return 5;
+    case "ultra":
+    case "persistent": return 5;
     default: return 2; // high or inherited/unknown effort
   }
 }

@@ -327,7 +327,7 @@ export async function runAppServerTurn(options, prepared = prepareAppServerTurn(
           return rpc("turn/steer", { threadId: state.sessionId, expectedTurnId, input: [{ type: "text", text }] });
         },
       });
-      await rpc("initialize", { clientInfo: { name: "codex-bridge", title: "Codex Bridge", version: "1.8.1" } });
+      await rpc("initialize", { clientInfo: { name: "codex-bridge", title: "Codex Bridge", version: "1.8.2" } });
       write({ method: "initialized" });
       const params = { cwd, model: options.model || undefined, modelProvider, sandbox, approvalPolicy: "never" };
       if (sandboxPolicy.type === "workspaceWrite") params.config = { sandbox_workspace_write: {

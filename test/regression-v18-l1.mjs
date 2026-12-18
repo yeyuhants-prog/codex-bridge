@@ -153,7 +153,7 @@ test("active tools survive duplicates, out-of-order IDs, anonymous items and rec
 
 test("always scales the actual silence deadline with reasoning effort", async () => {
   for (const [effort, multiplier] of [["low", 1], ["medium", 1], ["high", 2], ["xhigh", 3],
-    ["max", 5], ["ultra", 5], ["", 2], [undefined, 2], ["unknown", 2]]) {
+    ["max", 5], ["ultra", 5], ["persistent", 5], ["", 2], [undefined, 2], ["unknown", 2]]) {
     assert.equal(effortSilenceMultiplier(effort), multiplier);
   }
   fixture('send("turn.started"); setInterval(() => {}, 10000);');
